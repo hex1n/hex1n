@@ -1,48 +1,8 @@
 {
-  "_usage": "Content for the profile images. Edit, push to main, and the workflow rebuilds assets/ and the generated parts of README.md. Image text must use the characters in readme/glyphs.json (printable ASCII plus a few symbols). Tiles pair up two per row; an odd last tile, or one with \"wide\": true, takes the full row.",
+  "_usage": "The hero image only. Edit, run python3 readme/hero.py, and commit assets/hero-*.svg. Everything else lives in README.md as plain Markdown. Use printable ASCII here: the image draws text from readme/glyphs.json.",
   "hero": {
     "name": "hex1n",
     "title": "Backend Engineer (Java)",
-    "tagline": "Building agent tooling for real engineering work",
     "tags": ["Java", "Spring", "Go", "MCP", "Claude Code", "Codex"]
-  },
-  "projects": [
-    {
-      "name": "organon",
-      "category": "Agent workflow",
-      "description": "Core skills that help coding agents investigate, design, implement and review changes.",
-      "lang": "JavaScript"
-    },
-    {
-      "name": "stepwitness",
-      "category": "Verification",
-      "description": "End-to-end business verification for Claude Code.",
-      "lang": "JavaScript"
-    },
-    {
-      "name": "java-engineering-skills",
-      "category": "Agent skills",
-      "description": "Version-aware Java 8-21 backend skills: design, concurrency, Spring Boot, databases, testing and JVM performance.",
-      "lang": "Markdown",
-      "wide": true
-    },
-    {
-      "name": "db-mcp",
-      "category": "MCP server",
-      "description": "Multi-engine database MCP server for Codex and Claude Code, in a single Go binary.",
-      "lang": "Go"
-    },
-    {
-      "name": "sofarpc-cli",
-      "category": "MCP server",
-      "description": "Agent-first local MCP server for SOFARPC generic invoke, in pure Go.",
-      "lang": "Go"
-    }
-  ],
-  "skills": [
-    {"group": "Languages", "items": ["Java", "Go", "JavaScript", "Python", "Shell"]},
-    {"group": "Backend", "items": ["Spring Boot", "Spring Cloud", "SOFARPC"]},
-    {"group": "Data & messaging", "items": ["MySQL", "OceanBase", "Redis", "Kafka", "Flink"]},
-    {"group": "Agent tooling", "items": ["Claude Code", "Codex", "MCP", "Agent skills"]}
-  ]
+  }
 }
