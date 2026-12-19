@@ -3,7 +3,7 @@
 <!-- hero:end -->
 
 <!-- activity:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Activity - 712 contributions in the last year; 28 public repositories, 11 active in the last year; languages: JavaScript 52.9%, Go 26.0%, Java 13.2%, Shell 3.2%, Python 2.8%, Other 1.9%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Activity - 714 contributions in the last year; 29 public repositories, 12 active in the last year; languages: JavaScript 52.6%, Go 25.8%, Java 13.1%, Python 3.3%, Shell 3.2%, Other 1.9%"></picture>
 <!-- activity:end -->
 
 <!-- projects:start -->
