@@ -1,35 +1,18 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="hex1n - Backend Engineer (Java) - Java, Spring, Go, MCP, Claude Code, Codex"></picture>
+<!-- hero:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="hex1n - Backend Engineer (Java) - Building agent tooling for real engineering work - Java, Spring, Go, MCP, Claude Code, Codex"></picture>
+<!-- hero:end -->
 
-Building agent tooling for real engineering work: skills, MCP servers and verification plugins that Claude Code and Codex use in Java backend projects.
+<!-- activity:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Activity in the last year - 715 contributions; 128 active days; 7 days longest streak; languages by 606 public commits: JavaScript 61%, Go 24%, TypeScript 7.8%, Python 3.3%, Shell 2.0%, Other 1.8%"></picture>
+<!-- activity:end -->
 
-## Agent skills and workflow
+<!-- projects:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://github.com/hex1n/java-engineering-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-java-engineering-skills-dark.svg"><img src="assets/tile-java-engineering-skills-light.svg" width="100%" alt="java-engineering-skills - Agent skills: Version-aware Java 8–21 backend skills: design, concurrency, Spring Boot, MySQL, testing and JVM performance. (Claude Code / Codex)"></picture></a>
+<a href="https://github.com/hex1n/organon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-organon-dark.svg"><img src="assets/tile-organon-light.svg" width="50%" alt="organon - Agent workflow: Skills that help coding agents investigate, design, build and review. (JavaScript)"></picture></a><a href="https://github.com/hex1n/stepwitness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-stepwitness-dark.svg"><img src="assets/tile-stepwitness-light.svg" width="50%" alt="stepwitness - Verification: End-to-end business checks with evidence-backed reports. (JavaScript)"></picture></a>
+<a href="https://github.com/hex1n/db-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-db-mcp-dark.svg"><img src="assets/tile-db-mcp-light.svg" width="50%" alt="db-mcp - MCP server: One Go binary for MySQL, OceanBase and Redis, for agents. (Go)"></picture></a><a href="https://github.com/hex1n/sofarpc-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sofarpc-cli-dark.svg"><img src="assets/tile-sofarpc-cli-light.svg" width="50%" alt="sofarpc-cli - MCP server: Local MCP server for SOFARPC generic invoke, in pure Go. (Go)"></picture></a>
+<!-- projects:end -->
 
-**[organon](https://github.com/hex1n/organon)** · JavaScript<br>
-Core skills that help coding agents investigate, design, implement and review changes.
-
-**[java-engineering-skills](https://github.com/hex1n/java-engineering-skills)** · Claude Code / Codex plugin<br>
-Version-aware Java 8–21 backend skills: language use, module design, concurrency, Spring Boot, MySQL, testing and JVM performance.
-
-**[stepwitness](https://github.com/hex1n/stepwitness)** · Claude Code / Codex plugin<br>
-End-to-end business verification. It checks a flow from the page or the API and leaves a report with evidence and rerun steps.
-
-```sh
-claude plugin marketplace add https://github.com/hex1n/stepwitness.git --scope user
-claude plugin install stepwitness@stepwitness --scope user
-```
-
-## MCP servers
-
-**[db-mcp](https://github.com/hex1n/db-mcp)** · Go<br>
-One binary for inspecting test databases (MySQL, OceanBase, Redis) from Codex and Claude Code.
-
-```sh
-go install github.com/hex1n/db-mcp/cmd/db-mcp@latest
-```
-
-**[sofarpc-cli](https://github.com/hex1n/sofarpc-cli)** · Go<br>
-Agent-first local MCP server for SOFARPC generic invoke, in pure Go.
-
-```sh
-go install github.com/hex1n/sofarpc-cli/cmd/sofarpc-mcp@latest
-```
+<!-- footer:start -->
+<a href="https://github.com/hex1n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="hex1n - rebuilt daily from public GitHub data"></picture></a>
+<!-- footer:end -->

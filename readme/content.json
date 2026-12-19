@@ -1,8 +1,42 @@
 {
-  "_usage": "The hero image only. Edit, run python3 readme/hero.py, and commit assets/hero-*.svg. Everything else lives in README.md as plain Markdown. Use printable ASCII here: the image draws text from readme/glyphs.json.",
+  "_usage": "Content for the profile images. Edit, push to main, and the workflow rebuilds assets/ and the generated parts of README.md. Image text must use the characters in readme/glyphs.json (printable ASCII plus a few symbols such as · – — →). Keep descriptions short: tiles wrap at about 24 characters a line and show three lines. Tiles pair up two per row; a tile with \"wide\": true, or an odd last tile, takes the full row.",
   "hero": {
     "name": "hex1n",
     "title": "Backend Engineer (Java)",
+    "tagline": "Building agent tooling for real engineering work",
     "tags": ["Java", "Spring", "Go", "MCP", "Claude Code", "Codex"]
-  }
+  },
+  "projects": [
+    {
+      "name": "java-engineering-skills",
+      "category": "Agent skills",
+      "description": "Version-aware Java 8–21 backend skills: design, concurrency, Spring Boot, MySQL, testing and JVM performance.",
+      "lang": "Claude Code / Codex",
+      "wide": true
+    },
+    {
+      "name": "organon",
+      "category": "Agent workflow",
+      "description": "Skills that help coding agents investigate, design, build and review.",
+      "lang": "JavaScript"
+    },
+    {
+      "name": "stepwitness",
+      "category": "Verification",
+      "description": "End-to-end business checks with evidence-backed reports.",
+      "lang": "JavaScript"
+    },
+    {
+      "name": "db-mcp",
+      "category": "MCP server",
+      "description": "One Go binary for MySQL, OceanBase and Redis, for agents.",
+      "lang": "Go"
+    },
+    {
+      "name": "sofarpc-cli",
+      "category": "MCP server",
+      "description": "Local MCP server for SOFARPC generic invoke, in pure Go.",
+      "lang": "Go"
+    }
+  ]
 }
