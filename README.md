@@ -3,7 +3,7 @@
 <!-- hero:end -->
 
 <!-- activity:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Activity in the last year - 737 contributions; 131 active days; 7 days longest streak; languages by 624 public commits: JavaScript 62%, Go 24%, TypeScript 7.5%, Python 3.4%, Shell 1.9%, Other 1.8%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Activity in the last year - 741 contributions; 132 active days; 7 days longest streak; languages by 628 public commits: JavaScript 62%, Go 23%, TypeScript 7.5%, Python 3.3%, Shell 1.9%, Other 1.8%"></picture>
 <!-- activity:end -->
 
 <!-- projects:start -->
